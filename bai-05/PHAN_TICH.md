@@ -26,7 +26,7 @@
 
 ## 4. Số đo thực tế
 
-Python 3.13.5, Linux x86_64, trung bình 3 lượt đo trên môi trường thử nghiệm
+Python 3.13.5,trung bình 3 lượt đo trên môi trường thử nghiệm
 
 | Phép đo | n | list (ms) | Danh sách liên kết (ms) | Tăng list | Tăng liên kết |
 |---|---:|---:|---:|---:|---:|
